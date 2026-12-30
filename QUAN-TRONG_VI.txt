@@ -1,0 +1,33 @@
+====================================================================
+QUAN TRỌNG - HƯỚNG DẪN CÀI ĐẶT (PC)
+====================================================================
+
+1. Giải nén tệp .zip này và kéo hoặc sao chép thư mục "bin" trực tiếp 
+   vào thư mục gốc của trò chơi, chọn "Thay thế các tệp ở đích" 
+   (Replace the files in the destination) để tự động áp dụng mọi 
+   thay đổi.
+
+* Lưu ý cho người dùng Android: Gói này được thiết kế cho PC 
+  (Windows), tuy nhiên tệp plugin chính (Z_AdaptiveCore.js) vẫn có 
+  thể cài đặt thủ công trên Android bằng các công cụ bên ngoài (như 
+  JoiPlay, MaldiVes hoặc trình chỉnh sửa APK).
+
+--------------------------------------------------------------------
+GIỚI THIỆU VỀ MOD / PLUGIN (Z_AdaptiveCore)
+--------------------------------------------------------------------
+Bản mod/plugin tối ưu hóa này được thiết kế dành riêng cho các máy 
+tính cấu hình trung bình và yếu không có card đồ họa rời (sử dụng 
+đồ họa tích hợp). Nó loại bỏ tình trạng nghẽn cổ chai ở bộ lọc bản 
+đồ, menu và hiệu ứng hạt mà không làm mất đi cỏ cao tương tác hay 
+hiệu ứng hình ảnh của vũ khí đặc biệt.
+
+* Môi trường thử nghiệm: PC dùng CPU Intel Core i5-1235U (đồ họa 
+  tích hợp Intel Iris Xe) và 16 GB RAM, giúp tăng hiệu năng từ ~14 FPS 
+  lên mức 60 FPS ổn định.
+
+--------------------------------------------------------------------
+GHI CÔNG
+--------------------------------------------------------------------
+* Tác giả Mod: Fezz
+* Phát triển kỹ thuật & tối ưu hóa có sự hỗ trợ của AI
+====================================================================

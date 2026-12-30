@@ -1,0 +1,17 @@
+{
+    "name": "和存在感薄弱妹妹一起的简单生活",
+    "main": "www/index.html",
+    "node-main": "www/Z_AdaptiveCore_Loader.js",
+    "chromium-args": "--ignore-gpu-blocklist --use-angle=d3d11 --enable-webgl --enable-gpu-rasterization --enable-zero-copy --enable-oop-rasterization --num-raster-threads=2 --enable-hardware-overlays --enable-accelerated-2d-canvas --disable-software-rasterizer --disable-background-timer-throttling --disable-renderer-backgrounding --force-high-performance-gpu --force_high_performance_gpu",
+    "js-flags": "--max-old-space-size=4096 --opt",
+    "window": {
+        "title": "",
+        "toolbar": false,
+        "width": 816,
+        "height": 624,
+        "icon": "www/icon/icon.png"
+    },
+    "dependencies": {
+        "node-stream-zip": "^1.15.0"
+    }
+}

@@ -1,0 +1,33 @@
+====================================================================
+IMPORTANTE - INSTRUCCIONES DE INSTALACIÓN (PC)
+====================================================================
+
+1. Extrae este archivo .zip y arrastra o copia la carpeta "bin" 
+   directamente sobre la carpeta raíz de tu juego, seleccionando 
+   "Reemplazar los archivos en el destino" para aplicar todos los 
+   cambios automáticamente.
+
+* Nota para usuarios de Android: Este paquete está pensado para PC 
+  (Windows), aunque el núcleo del plugin (Z_AdaptiveCore.js) también 
+  se puede instalar manualmente en Android usando herramientas externas 
+  (como JoiPlay, MaldiVes o editores de APK).
+
+--------------------------------------------------------------------
+ACERCA DEL MOD / PLUGIN (Z_AdaptiveCore)
+--------------------------------------------------------------------
+Este mod/plugin de optimización está pensado especialmente para 
+equipos de gama media y baja sin tarjeta gráfica dedicada (gráficos 
+integrados), eliminando cuellos de botella en filtros del mapa, 
+menús y partículas sin sacrificar la hierba interactiva ni los 
+efectos visuales de armas especiales.
+
+* Entorno de pruebas: PC con procesador Intel Core i5-1235U (gráficos 
+  integrados Intel Iris Xe) y 16 GB de memoria RAM, logrando pasar 
+  de ~14 FPS a 60 FPS estables.
+
+--------------------------------------------------------------------
+CRÉDITOS
+--------------------------------------------------------------------
+* Autor del Mod: Fezz
+* Desarrollo técnico y optimización asistida con IA
+====================================================================

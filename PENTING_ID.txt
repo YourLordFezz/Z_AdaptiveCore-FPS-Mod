@@ -1,0 +1,33 @@
+====================================================================
+PENTING - PETUNJUK INSTALASI (PC)
+====================================================================
+
+1. Ekstrak file .zip ini dan seret atau salin folder "bin" langsung 
+   ke dalam folder utama (root) game Anda, lalu pilih "Ganti file di 
+   tujuan" (Replace the files in the destination) untuk menerapkan 
+   semua perubahan secara otomatis.
+
+* Catatan untuk pengguna Android: Paket ini dirancang untuk PC 
+  (Windows), namun plugin utamanya (Z_AdaptiveCore.js) juga dapat 
+  dipasang secara manual di Android menggunakan alat eksternal 
+  (seperti JoiPlay, MaldiVes, atau editor APK).
+
+--------------------------------------------------------------------
+TENTANG MOD / PLUGIN (Z_AdaptiveCore)
+--------------------------------------------------------------------
+Mod/plugin optimasi ini dirancang khusus untuk PC kelas menengah ke 
+bawah tanpa kartu grafis khusus (grafis terintegrasi). Mod ini 
+menghilangkan hambatan performa (bottleneck) pada filter peta, menu, 
+dan partikel tanpa menghapus rumput tinggi interaktif maupun efek 
+visual senjata khusus.
+
+* Lingkungan pengujian: PC dengan prosesor Intel Core i5-1235U (grafis 
+  terintegrasi Intel Iris Xe) dan RAM 16 GB, meningkatkan performa 
+  dari ~14 FPS menjadi 60 FPS stabil.
+
+--------------------------------------------------------------------
+KREDIT
+--------------------------------------------------------------------
+* Pembuat Mod: Fezz
+* Pengembangan teknis & optimasi dibantu oleh AI
+====================================================================
