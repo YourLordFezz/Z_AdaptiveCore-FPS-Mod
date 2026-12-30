@@ -1,3 +1,5 @@
+![Z_AdaptiveCore — FPS Boost & Optimization Mod](banner.png)
+
 # Z_AdaptiveCore - FPS Boost & Optimization Mod
 *Created by Fezz (YourLordFezz)*
 
@@ -18,6 +20,6 @@ Instead of deleting game assets or disabling mechanics, **Z_AdaptiveCore** optim
 ---
 
 ## Download & Installation
-1. Download `Z_AdaptiveCore_FPS_Mod_Release.zip` from **[GitHub Releases](https://github.com)** or **[itch.io](https://itch.io)**.
+1. Download `Z_AdaptiveCore_FPS_Mod_Release.zip` from **[GitHub Releases](https://github.com)**, **[itch.io](https://itch.io)**, or **Nexus Mods**.
 2. Extract the archive and drag/copy the `bin` folder into your game's root directory, then select **Replace**.
 3. Launch the game normally (includes installation notes in **13 languages** inside the archive).
